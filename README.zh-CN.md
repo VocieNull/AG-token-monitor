@@ -6,7 +6,7 @@
 
 AGY-Token Monitor 采用增量字节偏移扫描技术，完全离线、只读地解析本地 Antigravity 会话日志（`~/.gemini/antigravity/brain/<session-id>/.system_generated/logs/transcript.jsonl`），并在 **侧边辅助面板（`aux_pane`）** 与 **全屏页面（`global`）** 中为你提供交互式 MCP App 可视化仪表盘。
 
-![AGY-Token Monitor 仪表盘（简体中文）](./assets/preview-zh.jpg)
+![AGY-Token Monitor 仪表盘（简体中文）](./assets/preview-zh.png)
 
 ---
 
