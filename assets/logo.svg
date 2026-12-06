@@ -1,0 +1,20 @@
+<svg width="128" height="128" viewBox="0 0 128 128" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="agtm-bg" x1="20" y1="16" x2="108" y2="112" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#161E31"/>
+      <stop offset="100%" stop-color="#0B0F19"/>
+    </linearGradient>
+    <linearGradient id="agtm-arc" x1="30" y1="86" x2="98" y2="40" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#22D3EE"/>
+      <stop offset="55%" stop-color="#3B82F6"/>
+      <stop offset="100%" stop-color="#818CF8"/>
+    </linearGradient>
+  </defs>
+  <rect x="12" y="12" width="104" height="104" rx="26" fill="url(#agtm-bg)" stroke="#334155" stroke-width="2"/>
+  <path d="M36.5 85.5a34 34 0 1 1 55 0" stroke="#26334D" stroke-width="8.5" stroke-linecap="round"/>
+  <path d="M36.5 85.5a34 34 0 0 1 48.2-40.8" stroke="url(#agtm-arc)" stroke-width="8.5" stroke-linecap="round"/>
+  <circle cx="88.5" cy="49.5" r="3.6" fill="#F59E0B"/>
+  <path d="M64 66 81.5 48.5" stroke="#F1F5F9" stroke-width="4.4" stroke-linecap="round"/>
+  <circle cx="64" cy="66" r="6.8" fill="#10B981"/>
+  <rect x="50" y="91" width="28" height="5" rx="2.5" fill="#334155"/>
+</svg>

@@ -1,0 +1,25 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "ag-token-monitor",
+  "displayName": "AGY-Token Monitor",
+  "version": "1.0.0",
+  "description": "100% local, read-only token usage, context load, and prompt-cache hit-rate cockpit for Antigravity with interactive charts and zero telemetry.",
+  "logo": "assets/logo.svg",
+  "author": "Orchestrator Gemini 4 Neon + Gemini 4 Hydrogen",
+  "license": "MIT",
+  "homepage": "https://github.com/VocieNull/AG-token-monitor#readme",
+  "repository": "https://github.com/VocieNull/AG-token-monitor",
+  "keywords": [
+    "token",
+    "monitor",
+    "usage",
+    "context",
+    "cache",
+    "telemetry"
+  ],
+  "suggestedPrompts": [
+    "Open the Token Monitor dashboard to inspect active context load and 30-day trends",
+    "Summarize today's token usage, 5-hour burn rate, and which session used the most quota",
+    "Run local monitor diagnostics and check for any prompt cache drop alerts"
+  ]
+}
