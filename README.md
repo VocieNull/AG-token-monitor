@@ -6,6 +6,8 @@
 
 AGY-Token Monitor inspects your local Antigravity session transcripts (`~/.gemini/antigravity/brain/<session-id>/.system_generated/logs/transcript.jsonl`) completely offline using incremental byte-offset scanning and delivers an interactive MCP App dashboard inside both the **Auxiliary Pane (`aux_pane`)** and **Full-Page (`global`)** views.
 
+![AGY-Token Monitor Dashboard (English)](./assets/preview-en.jpg)
+
 ---
 
 ## Privacy & Security Guarantee
