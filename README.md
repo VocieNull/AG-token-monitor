@@ -1,5 +1,7 @@
 # AGY-Token Monitor
 
+**English** | [简体中文](./README.zh-CN.md)
+
 **100% local, read-only token usage, context load, and prompt-cache telemetry cockpit for Antigravity.**
 
 AGY-Token Monitor inspects your local Antigravity session transcripts (`~/.gemini/antigravity/brain/<session-id>/.system_generated/logs/transcript.jsonl`) completely offline using incremental byte-offset scanning and delivers an interactive MCP App dashboard inside both the **Auxiliary Pane (`aux_pane`)** and **Full-Page (`global`)** views.
